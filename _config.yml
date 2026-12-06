@@ -23,3 +23,5 @@ collections:
     permalink: /:collection/:path
 page_index:
   hide_main: true
+exclude:
+  - "*.code-workspace"
